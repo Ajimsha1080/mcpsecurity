@@ -1,0 +1,5 @@
+{"id":"log-1766942800451-pdk43","timestamp":"2025-12-28T17:26:40.451Z","agent_id":"mock-agent-uuid","tool_name":"crm","action":"read","decision":"allow","reason":"Policy Approved"}
+{"id":"log-1766942800478-e23nq","timestamp":"2025-12-28T17:26:40.478Z","agent_id":"mock-agent-uuid","tool_name":"crm","action":"delete","decision":"deny","reason":"Action 'delete' not supported by tool 'crm'"}
+{"id":"log-1766942800492-zqrn4","timestamp":"2025-12-28T17:26:40.492Z","agent_id":"mock-agent-uuid","tool_name":"filesystem","action":"read","decision":"deny","reason":"Action 'read' not supported by tool 'filesystem'"}
+{"id":"log-1766942800512-bc28u","timestamp":"2025-12-28T17:26:40.512Z","agent_id":"mock-agent-uuid","tool_name":"crm","action":"read","decision":"allow","reason":"Policy Approved"}
+{"id":"log-1766942800522-h953b","timestamp":"2025-12-28T17:26:40.522Z","agent_id":"mock-agent-uuid","tool_name":"crm","action":"read","decision":"deny","reason":"Replay Attack Detected"}

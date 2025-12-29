@@ -1,0 +1,43 @@
+[
+    {
+        "description": "Forwarding successful request",
+        "request": {
+            "method": "tools/call",
+            "params": {
+                "name": "filesystem/read_file"
+            }
+        },
+        "headers": {
+            "x-mcp-api-key": "sk_agent_007",
+            "x-tenant-id": "tenant-1"
+        },
+        "expectedStatus": 200,
+        "responseMatch": "simulated_success"
+    },
+    {
+        "description": "Blocking unauthorized action",
+        "request": {
+            "method": "tools/call",
+            "params": {
+                "name": "filesystem/write_file"
+            }
+        },
+        "headers": {
+            "x-mcp-api-key": "sk_agent_007"
+        },
+        "expectedStatus": 403,
+        "responseMatch": "Policy Violation"
+    },
+    {
+        "description": "Rejecting malformed JSON-RPC",
+        "request": {
+            "method": "tools/call",
+            "params": "wrong-type"
+        },
+        "headers": {
+            "x-mcp-api-key": "sk_agent_007"
+        },
+        "expectedStatus": 400,
+        "responseMatch": "Invalid Request"
+    }
+]
